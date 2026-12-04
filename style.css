@@ -247,3 +247,16 @@ a.history-row:hover strong{color:#a18862}
  .blog-grid .journal-card{margin-bottom:12px}
  .blog-article .article-body p{line-height:2.25;font-size:13px}
 }
+
+/* 2026-12 revision: mobile readability and profile labels */
+.profile-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 22px}
+.profile-caption .profile-role{margin-left:auto;white-space:nowrap}
+.philosophy-text p{overflow-wrap:anywhere}
+@media(max-width:650px){
+ .profile-caption{gap:6px 14px;letter-spacing:.12em}
+ .profile-caption .profile-role{margin-left:0}
+ .philosophy-text p{line-height:2.15}
+ .section-head{margin-bottom:30px}
+ .look-area .look-name{line-height:1.14}
+ .site-footer{padding-top:42px}
+}
