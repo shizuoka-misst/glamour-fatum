@@ -260,3 +260,102 @@ a.history-row:hover strong{color:#a18862}
  .look-area .look-name{line-height:1.14}
  .site-footer{padding-top:42px}
 }
+
+
+/* 2026-12 BRAND BOOK VISUAL REFRESH — content and puzzle mechanics preserved */
+:root {
+ --ink:#201e1b; --mute:#716c65; --gold:#a89065; --hair:#ddd6ca;
+ --paper:#f8f6f1; --cream:#efebe3; --gutter:clamp(24px,5.2vw,105px);
+ --serif:'Cormorant Garamond',Georgia,serif;
+}
+body {background:#f8f6f1; color:var(--ink)}
+.site-header {
+ position:relative; z-index:100; display:grid!important;
+ grid-template-columns:1fr auto 1fr!important;
+ align-items:center; min-height:84px!important;height:84px!important;
+ padding:0 var(--gutter)!important; gap:18px!important;
+ background:#f8f6f1!important;
+ border-bottom:1px solid #cfc7ba!important;
+}
+.site-header .header-side {display:block!important; font-size:9px; letter-spacing:.16em; color:#8a8175}
+.site-header .brand {margin:0!important; width:auto!important; justify-self:center; max-width:190px}
+.site-header .brand img {width:clamp(135px,15vw,185px)!important;max-height:68px!important;object-fit:contain}
+.site-header .menu-toggle {
+ justify-self:end;display:flex; position:relative; z-index:102;
+ flex-direction:column; align-items:center; justify-content:center;
+ width:52px;height:52px;cursor:pointer;background:transparent;
+ border:1px solid #bfb4a3;border-radius:0;padding:13px 12px;
+ color:#24211d;transition:background .2s,border-color .2s;
+}
+.menu-toggle:hover,.menu-toggle[aria-expanded='true'] {background:#eee9df;border-color:#978463}
+.menu-toggle span {display:block;width:23px;height:1px;background:currentColor;margin:3px 0;transition:transform .25s,opacity .2s}
+.menu-toggle[aria-expanded='true'] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded='true'] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded='true'] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.site-header nav.nav {
+ display:none!important;position:absolute;z-index:101;top:calc(100% + 1px);right:var(--gutter);
+ width:min(390px,calc(100vw - 36px));max-width:none!important;
+ padding:24px 28px!important;background:#f8f6f1!important;border:1px solid #c9bfae;
+ box-shadow:0 22px 65px rgba(31,23,13,.15);
+ flex-direction:column!important;grid-template-columns:none!important;
+ justify-content:flex-start!important;align-items:stretch!important;
+ gap:0!important;overflow:visible!important;margin:0!important;
+}
+.site-header nav.nav.is-open {display:flex!important}
+.site-header nav.nav a,.site-header nav.nav a[href='journal.html']{
+ display:flex!important;align-items:center;justify-content:space-between;width:100%;
+ min-height:60px;padding:14px 0!important;border-radius:0!important;
+ border-bottom:1px solid #e2dcd2;background:transparent!important;
+ font-size:12px!important;line-height:1.4!important;font-weight:500!important;
+ color:#292622!important;letter-spacing:.24em!important;white-space:normal!important;
+}
+.site-header nav.nav a::after{content:'↗';font-family:Georgia,serif;font-size:18px;font-weight:400;color:#998365}
+.site-header nav.nav a[aria-current='page']{color:#a4875b!important}
+.site-header nav.nav a:last-child{border-bottom:none}
+.menu-scrim {display:none;position:fixed;inset:0;z-index:90;background:rgba(28,24,21,.17)}
+.menu-scrim.is-visible {display:block}
+.strip{background:#ece7df!important;border-bottom:1px solid #d7cfc3;color:#6f6251!important;letter-spacing:.26em!important}
+.maison-intro{
+ background:linear-gradient(90deg,rgba(250,248,244,.94),rgba(250,248,244,.78)),url('silk_ivory_brandbook.png') center/cover no-repeat!important;
+ border-bottom:1px solid #d6cfc4;position:relative;
+}
+.maison-intro:after{content:'';position:absolute;inset:clamp(15px,2vw,32px);pointer-events:none;border:1px solid rgba(159,139,110,.22)}
+.maison-intro-center{position:relative;z-index:1}
+.maison-intro-serial,.philosophy-overline{font-size:10px!important;letter-spacing:.34em!important;color:#a28b6b!important}
+.maison-intro h1{font-size:clamp(23px,3.3vw,42px)!important;letter-spacing:.3em!important;margin-top:31px!important}
+.maison-intro-en{font-size:clamp(19px,2.2vw,30px)!important;color:#8f7c65!important}
+.maison-intro-meta,.maison-intro-bottom{color:#897761!important}
+.philosophy{background:#faf9f6!important;border-bottom:1px solid #d4cbbb}
+.philosophy-content{width:min(100%,760px)!important}
+.philosophy h2{font-size:clamp(34px,4.7vw,61px)!important;letter-spacing:.13em!important;line-height:1.7!important}
+.philosophy-text {border-left:1px solid #c9b89f;padding-left:clamp(20px,3.5vw,48px)}
+.philosophy-text p {color:#5e5952!important;line-height:2.5!important}
+.mirror-editorial{background:#f5f2ec!important}
+.mirror-photo img{filter:saturate(.68) contrast(1.04)!important}
+.section-head h2,.coda h2,.inner-hero h1,.archive-feature-title{color:#211f1c}
+.section-head h2,.chapter-title{letter-spacing:-.055em!important}
+.editorial-pair figure:first-child{transform:translateY(-12px)}
+.editorial-pair img {filter:contrast(1.05);transition:filter .25s}
+.editorial-pair img:hover {filter:contrast(1.09)}
+.collection-feature,.archive-feature,.blog-promo {border-color:#d8d0c3!important}
+.feature-copy .overline,.overline {color:#977a50!important}
+.site-footer{background:#ece8df;border-top:1px solid #d3cabd}
+.site-footer .footer-meta{color:#786e63}
+@media(max-width:700px){
+ .site-header {min-height:72px!important;height:72px!important;padding:0 17px!important;grid-template-columns:1fr auto 1fr!important}
+ .site-header .header-side{font-size:7px;letter-spacing:.06em;max-width:110px;line-height:1.55}
+ .site-header .brand {justify-self:center!important;margin:0!important;max-width:100%}
+ .site-header .brand img{width:min(37vw,160px)!important;max-height:58px!important}
+ .site-header .menu-toggle{width:45px;height:45px;padding:10px}
+ .site-header nav.nav{right:13px;top:calc(100% + 1px);width:calc(100vw - 26px);padding:14px 24px!important}
+ .site-header nav.nav a{font-size:11px!important;min-height:56px}
+ .maison-intro{min-height:max(480px,calc(82svh - 110px))!important}
+ .maison-intro h1{font-size:clamp(20px,6vw,26px)!important;letter-spacing:.13em!important}
+ .maison-intro:after{inset:13px}
+ .philosophy h2{font-size:clamp(27px,7.4vw,38px)!important}
+ .philosophy-text{padding-left:19px}
+}
+@media(max-width:390px){.site-header .header-side{font-size:6px;max-width:80px}}
+
+/* Transparent logo assets: do not use multiply blending on real alpha logos. */
+.brand img,.footer-logo,.maison-intro-logo{mix-blend-mode:normal!important;background:transparent!important}
